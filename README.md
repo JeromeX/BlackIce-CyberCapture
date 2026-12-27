@@ -4,9 +4,10 @@
 
 ![BlackIce CyberCapture](https://raw.githubusercontent.com/JeromeX/BlackIce-CyberCapture/main/assets/BlackIce-CyberCapture-banner.svg)
 
-**Modern Windows screen capture and recording**
+**Windows-Bildschirmfotos · Bildschirmaufnahmen · Audio**  
+**Windows screenshots · Screen recording · Audio capture**
 
-[English](#english) · [Deutsch](#deutsch) · [Downloads](https://github.com/JeromeX/BlackIce-CyberCapture/releases)
+[Deutsch](#deutsch) · [English](#english) · [Downloads / Herunterladen](https://github.com/JeromeX/BlackIce-CyberCapture/releases)
 
 ![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows)
 ![Closed Source](https://img.shields.io/badge/Source-Closed%20Source-e11d48)
@@ -17,85 +18,44 @@
 
 ---
 
-## Screenshots / Bildschirmfotos
+## Bildschirmfotos / Screenshots
 
 <table>
 <tr>
-<td width="50%" align="center">
-<a href="screenshots/03-capture-view.webp"><img src="screenshots/03-capture-view.webp" width="100%" alt="Capture view"/></a>
-<br/><strong>Capture / Aufnahme</strong>
+<td width="50%" valign="top">
+<a href="screenshots/03-capture-view.webp"><img src="screenshots/03-capture-view.webp" width="100%" alt="Aufnahmeansicht / Capture view"/></a>
+<p align="left"><strong>Aufnahme / Capture</strong></p>
 </td>
-<td width="50%" align="center">
-<a href="screenshots/04-settings.webp"><img src="screenshots/04-settings.webp" width="100%" alt="Settings"/></a>
-<br/><strong>Settings / Einstellungen</strong>
+<td width="50%" valign="top">
+<a href="screenshots/04-settings.webp"><img src="screenshots/04-settings.webp" width="100%" alt="Einstellungen / Settings"/></a>
+<p align="left"><strong>Einstellungen / Settings</strong></p>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<a href="screenshots/02-developer-info.webp"><img src="screenshots/02-developer-info.webp" width="100%" alt="Developer information"/></a>
-<br/><strong>Developer Info</strong>
+<td width="50%" valign="top" align="left">
+<a href="screenshots/02-developer-info.webp"><img src="screenshots/02-developer-info.webp" width="100%" alt="Entwicklerinfo / Developer info"/></a>
+<p align="left"><strong>Entwicklerinfo / Developer Info</strong></p>
 </td>
-<td width="50%" align="center">
-<a href="screenshots/05-screenshot-actions.webp"><img src="screenshots/05-screenshot-actions.webp" width="100%" alt="Screenshot actions"/></a>
-<br/><strong>Screenshot Actions</strong>
+<td width="50%" valign="top" align="left">
+<a href="screenshots/05-screenshot-actions.webp"><img src="screenshots/05-screenshot-actions.webp" width="72%" alt="Screenshot-Aktionen / Screenshot actions"/></a>
+<p align="left"><strong>Screenshot-Aktionen / Screenshot Actions</strong></p>
 </td>
 </tr>
 </table>
 
-## English
-
-BlackIce CyberCapture is a Windows desktop application for screenshots, screen recording and audio capture. Its dark cyberpunk interface combines quick capture actions with configurable recording settings.
-
-### Features
-
-- Full-screen, window and selectable-region screenshots
-- Multi-monitor selection, including the complete virtual desktop
-- Video recording to MP4 using Windows Media Foundation
-- CPU and GPU encoder selection, depending on available Windows codecs and hardware
-- System audio and microphone capture options
-- Separate audio export options
-- Global keyboard shortcuts
-- Tray menu for quick capture and recording controls
-- Mouse pointer and click visualisation options
-- Configurable screenshot and recording folders
-- German and English interface
-- Optional start with Windows
-
-### Download and install
-
-1. Open **[Releases](https://github.com/JeromeX/BlackIce-CyberCapture/releases)**.
-2. Download the latest `BlackIce-CyberCapture-Setup` installer.
-3. Run the installer and select English or German.
-4. Follow the setup steps. Windows startup is optional.
-
-> This repository distributes end-user builds only. Application source code is not provided.
-
-### System requirements
-
-- Windows 10 or Windows 11, 64-bit
-- .NET 10 runtime is included with the self-contained installer
-- Compatible graphics and audio drivers for the selected capture and encoding modes
-- Inno Setup is not required by end users
-
-### Support
-
-Please use [Issues](https://github.com/JeromeX/BlackIce-CyberCapture/issues) to report bugs or request features. Include your Windows version, display setup and relevant details.
-
----
-
 ## Deutsch
 
-BlackIce CyberCapture ist eine Windows-Anwendung für Screenshots, Bildschirmaufnahmen und Audioaufnahmen. Die dunkle Cyberpunk-Oberfläche verbindet schnelle Aufnahmefunktionen mit anpassbaren Einstellungen.
+BlackIce CyberCapture ist eine Windows-Anwendung für Screenshots, Bildschirmaufnahmen und Audioaufnahmen. Die dezente Cyberpunk-Oberfläche bündelt schnelle Aufnahmeaktionen und frei konfigurierbare Einstellungen.
 
 ### Funktionen
 
 - Screenshots von Vollbild, Fenstern und frei wählbaren Bereichen
 - Auswahl einzelner Monitore oder des gesamten virtuellen Desktops
-- Videoaufnahme als MP4 über Windows Media Foundation
-- CPU- und GPU-Encoder-Auswahl, abhängig von Hardware und verfügbaren Windows-Codecs
+- Videoaufnahme als MP4 mit wählbarer Auflösung, Bildrate und Qualität
+- CPU- und GPU-Encoding, abhängig von Hardware und verfügbaren Codecs
 - Aufnahme von Systemsound und Mikrofon
 - Separate Audioexport-Optionen
-- Globale Tastaturkürzel
+- Frei definierbare globale Tastaturkürzel
 - Tray-Menü für schnelle Screenshots und Aufnahmesteuerung
 - Optionen zur Anzeige von Mauszeiger und Mausklicks
 - Frei wählbare Speicherorte für Screenshots und Aufzeichnungen
@@ -105,7 +65,7 @@ BlackIce CyberCapture ist eine Windows-Anwendung für Screenshots, Bildschirmauf
 ### Download und Installation
 
 1. Öffne **[Releases](https://github.com/JeromeX/BlackIce-CyberCapture/releases)**.
-2. Lade den aktuellen Installer `BlackIce-CyberCapture-Setup` herunter.
+2. Lade den aktuellen Installer herunter.
 3. Starte das Setup und wähle Deutsch oder Englisch.
 4. Folge den Installationsschritten. Der Windows-Autostart ist optional.
 
@@ -124,8 +84,51 @@ Fehler und Funktionswünsche bitte über [Issues](https://github.com/JeromeX/Bla
 
 ---
 
-## License and distribution
+## English
+
+BlackIce CyberCapture is a Windows desktop application for screenshots, screen recording and audio capture. Its understated cyberpunk interface combines quick capture actions with configurable recording settings.
+
+### Features
+
+- Full-screen, window and selectable-region screenshots
+- Multi-monitor selection, including the complete virtual desktop
+- MP4 video recording with configurable resolution, frame rate and quality
+- CPU and GPU encoding, depending on available hardware and codecs
+- System audio and microphone capture options
+- Separate audio export options
+- Fully configurable global keyboard shortcuts
+- Tray menu for quick capture and recording controls
+- Mouse pointer and click visualisation options
+- Configurable screenshot and recording folders
+- German and English interface
+- Optional start with Windows
+
+### Download and installation
+
+1. Open **[Releases](https://github.com/JeromeX/BlackIce-CyberCapture/releases)**.
+2. Download the latest installer.
+3. Run setup and choose English or German.
+4. Follow the setup steps. Windows startup is optional.
+
+> This repository distributes end-user builds only. Application source code is not provided.
+
+### System requirements
+
+- Windows 10 or Windows 11, 64-bit
+- The .NET 10 runtime is included with the self-contained installer
+- Compatible graphics and audio drivers for the selected capture and encoding modes
+- Inno Setup is not required by end users
+
+### Support
+
+Please use [Issues](https://github.com/JeromeX/BlackIce-CyberCapture/issues) to report bugs or request features. Include your Windows version, display setup and relevant details.
+
+---
+
+## Lizenz und Weitergabe / License and distribution
 
 BlackIce CyberCapture is proprietary closed-source software. No source code or permission to redistribute modified versions is granted through this repository. Use and redistribution are governed by the license terms distributed with the application.
+
+BlackIce CyberCapture ist proprietäre Closed-Source-Software. Dieses Repository enthält keinen Quellcode und erteilt keine Erlaubnis zur Weitergabe veränderter Versionen. Es gelten die mit der Anwendung bereitgestellten Lizenzbedingungen.
 
 Copyright © 2026 Malte Speck · JeromeX
