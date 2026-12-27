@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![BlackIce CyberCapture](https://raw.githubusercontent.com/JeromeX/BlackIce-CyberCapture/main/assets/BlackIce-CyberCapture-banner.png)
+![BlackIce CyberCapture](https://raw.githubusercontent.com/JeromeX/BlackIce-CyberCapture/main/assets/BlackIce-CyberCapture-banner.svg)
 
 **Modern Windows screen capture and recording**
 
