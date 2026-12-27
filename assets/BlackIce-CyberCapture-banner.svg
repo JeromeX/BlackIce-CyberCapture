@@ -1,14 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset=".55" stop-color="#111b30"/><stop offset="1" stop-color="#211633"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142b43"/><stop offset=".52" stop-color="#1b2d49"/><stop offset="1" stop-color="#30233f"/></linearGradient>
  <linearGradient id="ice"><stop stop-color="#35ddf5"/><stop offset="1" stop-color="#45ff91"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#35ddf5" stop-opacity=".25"/><stop offset="1" stop-color="#35ddf5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#35ddf5" stop-opacity=".22"/><stop offset="1" stop-color="#35ddf5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="violet"><stop stop-color="#b77bff" stop-opacity=".16"/><stop offset="1" stop-color="#b77bff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bd9ff" stroke-opacity=".055" stroke-width="1"/></pattern>
 </defs>
 <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-<circle cx="180" cy="150" r="230" fill="url(#glow)"/>
-<circle cx="1080" cy="280" r="250" fill="#a78bfa" opacity=".07"/>
+<rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+<circle cx="185" cy="145" r="240" fill="url(#glow)"/>
+<circle cx="1050" cy="255" r="270" fill="url(#violet)"/>
 <path d="M0 235H1200" stroke="#35ddf5" stroke-opacity=".28"/>
-<path d="M700 0l-80 80h230l70-70h280" stroke="#ff4b9d" stroke-opacity=".28" fill="none" stroke-width="2"/>
+<path d="M690 0l-78 78h226l72-70h290" stroke="#ff4b9d" stroke-opacity=".30" fill="none" stroke-width="2"/>
+<path d="M0 48h80l22-22h70M1020 300l42-42h138" stroke="#35ddf5" stroke-opacity=".22" fill="none" stroke-width="2"/>
 <g transform="translate(80 100) scale(.48)" fill="none" stroke="url(#ice)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
  <path d="M20 25h34l12-18h58l12 18h34q15 0 15 15v100q0 15-15 15H20q-15 0-15-15V40q0-15 15-15z"/>
  <circle cx="93" cy="90" r="37"/><circle cx="93" cy="90" r="18" stroke="#ff4b9d"/>
@@ -17,7 +21,7 @@
 <g font-family="Segoe UI,Arial,sans-serif">
  <text x="220" y="115" fill="#eaf7ff" font-size="62" font-weight="700" letter-spacing="2">BLACKICE</text>
  <text x="224" y="163" fill="#35ddf5" font-size="27" font-weight="600" letter-spacing="5">CYBERCAPTURE</text>
- <text x="224" y="211" fill="#b9c9df" font-size="20">Windows screenshots · Screen recording · Audio capture</text>
+ <text x="224" y="211" fill="#d0dfef" font-size="20">Windows capture · Video recording · Audio</text>
  <text x="1112" y="264" fill="#45ff91" text-anchor="end" font-size="15">JEROMEX SOFTWARE</text>
 </g>
 </svg>
