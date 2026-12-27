@@ -19,12 +19,28 @@
 
 ## Screenshots / Bildschirmfotos
 
-<div align="center">
-<a href="screenshots/02-developer-info.webp"><img src="screenshots/02-developer-info.webp" width="48%" alt="Developer Info"/></a>
-<a href="screenshots/03-capture-view.webp"><img src="screenshots/03-capture-view.webp" width="48%" alt="Capture view"/></a>
-<a href="screenshots/04-settings.webp"><img src="screenshots/04-settings.webp" width="48%" alt="Settings"/></a>
-<a href="screenshots/05-screenshot-actions.webp"><img src="screenshots/05-screenshot-actions.webp" width="48%" alt="Screenshot actions"/></a>
-</div>
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="screenshots/03-capture-view.webp"><img src="screenshots/03-capture-view.webp" width="100%" alt="Capture view"/></a>
+<br/><strong>Capture / Aufnahme</strong>
+</td>
+<td width="50%" align="center">
+<a href="screenshots/04-settings.webp"><img src="screenshots/04-settings.webp" width="100%" alt="Settings"/></a>
+<br/><strong>Settings / Einstellungen</strong>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="screenshots/02-developer-info.webp"><img src="screenshots/02-developer-info.webp" width="100%" alt="Developer information"/></a>
+<br/><strong>Developer Info</strong>
+</td>
+<td width="50%" align="center">
+<a href="screenshots/05-screenshot-actions.webp"><img src="screenshots/05-screenshot-actions.webp" width="100%" alt="Screenshot actions"/></a>
+<br/><strong>Screenshot Actions</strong>
+</td>
+</tr>
+</table>
 
 ## English
 
