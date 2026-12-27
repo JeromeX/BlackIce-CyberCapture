@@ -17,6 +17,15 @@
 
 ---
 
+## Screenshots / Bildschirmfotos
+
+<div align="center">
+<a href="screenshots/02-developer-info.webp"><img src="screenshots/02-developer-info.webp" width="48%" alt="Developer Info"/></a>
+<a href="screenshots/03-capture-view.webp"><img src="screenshots/03-capture-view.webp" width="48%" alt="Capture view"/></a>
+<a href="screenshots/04-settings.webp"><img src="screenshots/04-settings.webp" width="48%" alt="Settings"/></a>
+<a href="screenshots/05-screenshot-actions.webp"><img src="screenshots/05-screenshot-actions.webp" width="48%" alt="Screenshot actions"/></a>
+</div>
+
 ## English
 
 BlackIce CyberCapture is a Windows desktop application for screenshots, screen recording and audio capture. Its dark cyberpunk interface combines quick capture actions with configurable recording settings.
