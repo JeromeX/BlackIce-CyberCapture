@@ -23,21 +23,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="screenshots/03-capture-view.webp"><img src="screenshots/03-capture-view.webp" width="100%" alt="Aufnahmeansicht / Capture view"/></a>
+<a href="screenshots/01-capture-view.png"><img src="screenshots/01-capture-view.png" width="100%" alt="Aufnahmeansicht / Capture view"/></a>
 <p align="left"><strong>Aufnahme / Capture</strong></p>
 </td>
 <td width="50%" valign="top">
-<a href="screenshots/04-settings.webp"><img src="screenshots/04-settings.webp" width="100%" alt="Einstellungen / Settings"/></a>
+<a href="screenshots/02-settings.png"><img src="screenshots/02-settings.png" width="100%" alt="Einstellungen / Settings"/></a>
 <p align="left"><strong>Einstellungen / Settings</strong></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="left">
-<a href="screenshots/02-developer-info.webp"><img src="screenshots/02-developer-info.webp" width="100%" alt="Entwicklerinfo / Developer info"/></a>
+<a href="screenshots/03-developer-info.png"><img src="screenshots/03-developer-info.png" width="100%" alt="Entwicklerinfo / Developer info"/></a>
 <p align="left"><strong>Entwicklerinfo / Developer Info</strong></p>
 </td>
 <td width="50%" valign="top" align="left">
-<a href="screenshots/05-screenshot-actions.webp"><img src="screenshots/05-screenshot-actions.webp" width="72%" alt="Screenshot-Aktionen / Screenshot actions"/></a>
+<a href="screenshots/04-screenshot-actions.png"><img src="screenshots/04-screenshot-actions.png" width="72%" alt="Screenshot-Aktionen / Screenshot actions"/></a>
 <p align="left"><strong>Screenshot-Aktionen / Screenshot Actions</strong></p>
 </td>
 </tr>
