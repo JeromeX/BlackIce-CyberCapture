@@ -9,15 +9,15 @@
 <circle cx="1080" cy="280" r="250" fill="#a78bfa" opacity=".07"/>
 <path d="M0 235H1200" stroke="#35ddf5" stroke-opacity=".28"/>
 <path d="M700 0l-80 80h230l70-70h280" stroke="#ff4b9d" stroke-opacity=".28" fill="none" stroke-width="2"/>
-<g transform="translate(72 75)" fill="none" stroke="url(#ice)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(80 100) scale(.48)" fill="none" stroke="url(#ice)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
  <path d="M20 25h34l12-18h58l12 18h34q15 0 15 15v100q0 15-15 15H20q-15 0-15-15V40q0-15 15-15z"/>
  <circle cx="93" cy="90" r="37"/><circle cx="93" cy="90" r="18" stroke="#ff4b9d"/>
  <path d="M30 4h20M136 4h20M30 177h20M136 177h20"/>
 </g>
 <g font-family="Segoe UI,Arial,sans-serif">
- <text x="300" y="115" fill="#eaf7ff" font-size="62" font-weight="700" letter-spacing="2">BLACKICE</text>
- <text x="304" y="163" fill="#35ddf5" font-size="27" font-weight="600" letter-spacing="5">CYBERCAPTURE</text>
- <text x="304" y="211" fill="#b9c9df" font-size="20">Windows screenshots · Screen recording · Audio capture</text>
+ <text x="220" y="115" fill="#eaf7ff" font-size="62" font-weight="700" letter-spacing="2">BLACKICE</text>
+ <text x="224" y="163" fill="#35ddf5" font-size="27" font-weight="600" letter-spacing="5">CYBERCAPTURE</text>
+ <text x="224" y="211" fill="#b9c9df" font-size="20">Windows screenshots · Screen recording · Audio capture</text>
  <text x="1112" y="264" fill="#45ff91" text-anchor="end" font-size="15">JEROMEX SOFTWARE</text>
 </g>
 </svg>
